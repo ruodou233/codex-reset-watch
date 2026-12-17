@@ -1,6 +1,6 @@
 ---
 name: codex-reset-watch
-description: 检查 Codex 周额度与 Tibo/社区临时重置信号，用保守模型给出“猛猛蹬/可以加速蹬/稳着蹬/收着蹬”建议。Use when the user asks about Codex weekly quota, reset chances, Tibo reset announcements, or whether they can “猛猛蹬”.
+description: 结合 Codex 周额度、消耗速度和 Tibo 或社区临时重置信号，估计续航与使用节奏。单查剩余额度优先用宿主现有查询工具，缺少时可用本技能的本机查询。
 ---
 
 # Codex Reset Watch
